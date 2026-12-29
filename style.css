@@ -1,0 +1,173 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.5;
+}
+.menu{
+    font-weight: bold;
+    color: #fff;
+    background-color: #45015d;
+    border-radius: 15px;
+    padding: 10px 20px;
+    position: fixed;
+    width: 150px;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+.menu a{
+    width: 100%;
+    display: block;
+    padding: 8px 16px;
+    color: inherit;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+.menu a:hover{
+    color: #000;
+    background-color: #fff;
+}
+.main h1{
+    font-weight: 400;
+    font-size: 64px;
+}
+.main{
+    margin-left: 360px;
+    margin-right: 40px;
+    margin-top: 80px;
+}
+.images img{
+    width: 45%;
+    border-radius: 10px;
+    margin: 5px;
+    opacity: 0.7;
+}
+.images img:hover{
+    opacity: 1;
+}
+h2{
+    color: #45015d;
+    font-size: 48px;
+    font-weight: 400;
+    margin: 10px 0;
+}
+hr{
+    border: 5px solid #45015d;
+    border-radius: 5px;
+    margin: 20px 0;
+}
+.member{
+    display: inline-block;
+    padding: 8px;
+    width: 30%;
+    box-sizing: border-box;
+}
+.member img{
+    width: 100%;
+    border-radius: 10px;
+    filter: grayscale(30%);
+}
+.member .description{
+    background-color: #f1f1f1;
+    border-radius: 5px;
+    padding: 2px 16px 5px;
+}
+.member .position{
+    color: gray;
+}
+.tariff{
+    width: 49%;
+    display: inline-block;
+    box-sizing: border-box;
+    padding: 0 8px;
+    min-width: 150px;
+    vertical-align: middle;
+    text-align: center;
+}
+.tariff ul{
+    background-color: #f1f1f1;
+    color: black;
+    padding: 0;
+    margin: 0;
+    border-radius: 10px;
+}
+.tariff li{
+    list-style-type: none;
+    padding: 16px 0;
+    border-bottom: 1px solid #ddd;
+    border-radius: 10px;
+}
+.tariff-name{
+    color: #fff;
+    background-color: #45015d;
+    font-size: 24px;
+    padding: 32px 0 !important;
+}
+.price{
+    font-size: 30px;
+    font-weight: 400;
+}
+.period{
+    opacity: 0.7;
+}
+.tariff button{
+    background-color: #fff;
+    color: #45015d;
+    border-radius: 20px;
+    padding: 15px 20px;
+    border: none;
+    outline: none;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+}
+.tariff button:hover{
+    color: #fff;
+    background-color: #45015d;
+}
+.pro .tariff-name{
+    background-color: #f44336;
+}
+.pro button{
+    background-color: #f44336;
+    color: #fff;
+}
+#contact input{
+    border: 1px solid #ccc;
+    outline: none;
+    padding: 8px;
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 16px;
+    border-radius: 6px;
+}
+#contact button{
+    background-color: #45015d;
+    color: #fff;
+    border-radius: 10px;
+    padding: 12px 24px;
+    border: none;
+    outline: none;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+    width: 100%;
+    display: block;
+}
+#contact button:hover{
+    color: #45015d;
+    background-color: #ccc;
+}
+#footter{
+    background-color: #f1f1f1;
+    text-align: right;
+    padding: 32px 58px;
+}
+#designers, #servises, #packages, #contact, #footter{
+    margin-top: 75px;
+}
